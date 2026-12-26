@@ -2,7 +2,7 @@
 //for continual update (such that changes made are displayed immediately on the terminal) 
 const express = require('express');//1. i imported express 
 const port = 3000;//3. i then defined the port that i want to use 
-const productRoutes = require('./routes/productRoutes'); 
+const productRoutes = require('./routes/productsRoutes'); 
 const app = express();//2. i then initialised the app 
 app.use(express.json);//5. i then configured the middleware to allow me return json 
 //4. i then connected my product routes 
